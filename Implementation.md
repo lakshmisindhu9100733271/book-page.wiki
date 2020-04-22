@@ -1,6 +1,6 @@
 # <h1>Search:</h1>
 <p> The implementation of searching is as follows:<br>
-`Home page:`
+#`Home page:`
 <br>
 * Search based on the text in the search box and radio button option.<br>
 * Select the year and author from the drop-down list is optional.<br>
