@@ -3,7 +3,7 @@
 1. A search box will be provided in the user's home page.<br>
 2. User can enter the title of the book otherwise he can select by year and author.<br>
 3. If the user enters the year then a list of authors is available as a drop-down. He selects the author then a list of 
-   books will be displayed in search page with hyperlinks.<br>
+ books will be displayed in search page with hyperlinks.</p>
 <br>
 Welcome to the book-page wiki!
 #<h1>Designing of Book-Page</h1>
