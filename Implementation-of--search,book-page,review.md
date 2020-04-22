@@ -8,3 +8,9 @@
 <br>
 #<h1>Book-page</h1>
 <p>Whenever the users click on a book from the results of the search page,through the book-route the page will be redirects to the book page.The required book will be fetch from the book list which are stored in the database based on ISBN number.By this ISBN number the book and its details are displayed on the html page </p>
+<br>
+<h1> Reviewer page<h1>
+<p>
+1. Here through the reviewer route the page reviewer.html will be displayed.<br>
+2. Here we send a query as login Id into the database of admin so from its not matches with that user will rate the book and can comment.<br>
+3. There we will provide a refresh button by clicking on that to can find out his comment on the book page.
