@@ -13,7 +13,7 @@ The following are the book details which are provided in this page.<br>
 2.Title of the book.<br>
 3.Author.<br>
 4.Year published.<br>
-5.Book Rating and Review.<br>
+5.Book Rating.<br>
 <br>
 <h1>Reviewer page<h1>
 <p>when the book details are displayed successfully then we provide a small button below the book make a review. the n automatically the book reviewer page will be redirected.
