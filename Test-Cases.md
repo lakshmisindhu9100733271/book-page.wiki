@@ -9,5 +9,5 @@
 If it is valid then the book details are displayed otherwise throws the error message "Book is NOT AVAILABLE".<br>
 
 <h1> Reviewer page</h1>
-* When the user id is present in the admin database then it will throw an error "ALREADY REGISTER"<br>
+* When the user id is present in the deatils database then it will throw an error "ALREADY REGISTER"<br>
 * If not then the comment will be successfully added
