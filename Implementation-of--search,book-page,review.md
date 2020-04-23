@@ -12,5 +12,5 @@
 <h1> Reviewer page<h1>
 <p>
 1. Here through the reviewer route the page reviewer.html will be displayed.<br>
-2. Here we send a query as login Id into the database of admin so from its not matches with that user will rate the book and can comment.<br>
-3. There we will provide a refresh button by clicking on that to can find out his comment on the book page.
+2. Here we send a query as login Id into the database of details so from its not matches with that user will rate the book and can comment.<br>
+3. There we will provide a submit button by clicking on that to can find out his comment on the book page.
